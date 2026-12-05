@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Digital Warga</string>
+    <string name="google_oauth_client_id">1075203258680-k8om17nd65dakarrnqdd42k2007k2743.apps.googleusercontent.com</string>
+    <string name="cd_app_logo">Logo Aplikasi</string>
+    <string name="cd_hero_banner">Ilustrasi Lingkungan Warga</string>
+    <string name="cd_qr_code">Kode QR Verifikasi Dokumen</string>
+    <string name="cd_empty_state">Belum ada data</string>
+</resources>

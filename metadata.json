@@ -1,0 +1,6 @@
+{
+  "name": "Digital Warga",
+  "description": "Aplikasi manajemen RT/RW modern dengan pengumuman warga, pengajuan surat pengantar PDF otomatis dengan QR verifikasi & tanda tangan barcode, kas warga, database warga, pengaduan, kepengurusan, dan sinkronisasi Google Sheets & Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
